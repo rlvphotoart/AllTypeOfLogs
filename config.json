@@ -1,0 +1,70 @@
+{
+    "delta_threshold_ms": 100,
+    "jump_threshold_percent": 10.0,
+    "value_ranges": {
+        "engine_rpm": {"min": 0, "max": 8000},
+        "vehicle_speed": {"min": 0, "max": 250},
+        "coolant_temp": {"min": -40, "max": 130},
+        "throttle_position": {"min": 0, "max": 100},
+        "battery_voltage": {"min": 9.0, "max": 15.5}
+    },
+    "required_signals": [
+        "engine_rpm",
+        "vehicle_speed",
+        "coolant_temp",
+        "throttle_position",
+        "battery_voltage"
+    ],
+    "signal_aliases": {
+        "rpm": "engine_rpm",
+        "speed": "vehicle_speed",
+        "temp": "coolant_temp",
+        "throttle": "throttle_position",
+        "voltage": "battery_voltage"
+    },
+    "ignore_signals": [
+        "timestamp",
+        "raw",
+        "message"
+    ],
+    "ui": {
+        "theme": "dark",
+        "font_family": "Arial, sans-serif",
+        "font_size": 10,
+        "recent_files": [],
+        "window_geometry": {
+            "width": 1200,
+            "height": 800,
+            "x": 0,
+            "y": 0,
+            "maximized": false
+        }
+    },
+    "analysis": {
+        "auto_detect_signals": true,
+        "auto_calculate_statistics": true,
+        "detect_missing_signals": true,
+        "detect_out_of_range_values": true,
+        "detect_timing_anomalies": true,
+        "detect_duplicate_entries": true,
+        "detect_invalid_formats": true
+    },
+    "export": {
+        "default_format": "excel",
+        "excel": {
+            "include_raw_data": true,
+            "include_anomalies": true,
+            "include_statistics": true,
+            "include_plots": true
+        },
+        "pdf": {
+            "title": "Log Signal Analysis Report",
+            "author": "Log Signal Validator",
+            "include_summary": true,
+            "include_anomalies": true,
+            "include_plots": true,
+            "include_raw_data": false
+        },
+        "default_directory": ""
+    }
+}
